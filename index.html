@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Khảo Sát</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Form Khảo Sát</h1>
+    <div class="images">
+      <img src="images/image1.png" alt="Ảnh 1">
+      <img src="images/image2.png" alt="Ảnh 2">
+</div>
+
+
+  <form>
+    <label>Họ: </label>
+    <input type="text" name="firstname" required><br><br>
+
+    <label>Tên: </label>
+    <input type="text" name="lastname" required><br><br>
+
+    <label>Email: </label>
+    <input type="email" name="email" required><br><br>
+
+    <label>Ngày sinh: </label>
+    <input type="date" name="dob"><br><br>
+
+    <p>Bạn biết trang này từ đâu?</p>
+    <input type="radio" name="source" value="facebook"> Facebook <br>
+    <input type="radio" name="source" value="friend"> Bạn bè <br>
+    <input type="radio" name="source" value="search"> Google <br><br>
+
+    <p>Bạn muốn nhận thông báo qua:</p>
+    <input type="checkbox" name="contact" value="email"> Email <br>
+    <input type="checkbox" name="contact" value="sms"> Tin nhắn <br><br>
+
+    <label>Liên hệ bằng cách nào?</label>
+    <select name="method">
+      <option>Email</option>
+      <option>Điện thoại</option>
+      <option>SMS</option>
+    </select><br><br>
+
+    <button type="submit">Gửi</button>
+    <button type="reset">Làm lại</button>
+  </form>
+</body>
+</html>
